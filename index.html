@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sander: 3 Years Unwrapped</title>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sander-it.github.io/work-wrapped/">
+<meta property="og:title" content="Sander: 3 Years Unwrapped">
+<meta property="og:description" content="Drie jaar Power Platform, flows en AI-agents bij Sopra Steria, als jaaroverzicht in stripboekstijl. Zet de naald op een jaar.">
+<meta property="og:image" content="https://sander-it.github.io/work-wrapped/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="3 Years Unwrapped, Sander van Kleef, met een getekende platenspeler">
+<meta property="og:locale" content="nl_NL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Sander van Kleef">
+<meta name="description" content="Drie jaar Power Platform en AI-agents bij Sopra Steria, als jaaroverzicht in stripboekstijl.">
+<meta name="claude:search" content="Een terugblik in story-stijl op drie jaar werk als Power Platform- en Copilot-consultant, opgezet als een jaaroverzicht van een muziekdienst in stripboekstijl. Je scrolt door zestien schermen met top genres, top tracks, certificaten, quotes in tekstballonnen, fun facts en carpool-karaoke, en draait op het eerste scherm aan een getekende platenspeler. Bijna zwarte schermen met enorme letters, oranje en magenta accenten, stickers met dikke inktlijnen en harde schaduwen. Ook te zien als een year-in-review, wrapped of career recap.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · v2.0.0 · redesign: restyle (custom, by request) · genre: playful · signature: one ink line with a hard shadow on every sticker, bubble and card · theme: custom "Wrapped stripboek" */
+/* critique: the Wrapped look is kept on the user's word (weight 900 display, grain, aura glow, small sticker labels above heads); the cartoon lives in ink outlines, hard offset shadows, speech bubbles and starbursts, nowhere else */
+/* waive 54, 67 (labels above heads): the user chose the Wrapped look, where the small label names each screen; they are drawn as stickers in the body face, sentence case, untracked */
+/* waive 80 (drawn illustration): the user asked for a cartoon feel and chose one hairline figure for the first screen */
+:root{
+  color-scheme:dark;
+  --night:#121212;--deep:#0a0a0b;--raised:#1f1f1f;--rule:#2a2a2a;
+  --paper:#F2EFE9;--ink:#141414;--text:#fbf8f4;--muted:#b3b3b3;
+  --or:#FF7A1A;--mg:#E5007D;--or-soft:rgba(255,122,26,.75);--mg-deep:#B8005F;
+  --grid:rgba(255,255,255,.3);--hl-midc:#8f8f8f;--hl-loc:#5a5a5a;
+  --f-display:'Inter Tight',Inter,system-ui,sans-serif;--f-body:Inter,system-ui,sans-serif;
+  --line:3px;--pop:6px;--r:16px;
+}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--deep);color:var(--text);font:16px/1.5 var(--f-body);overflow-x:clip}
+h1,h2,.big{font-family:var(--f-display);font-weight:900;line-height:.95;letter-spacing:-.045em;margin:0;text-wrap:balance;overflow-wrap:break-word;min-width:0}
+p{margin:0}
+.k{position:relative;z-index:2;align-self:flex-start;font:700 14px/1 var(--f-body);color:var(--ink);background:var(--paper);border:var(--line) solid var(--ink);border-radius:8px;padding:8px 12px;box-shadow:4px 4px 0 var(--or);transform:rotate(-2deg)}
+.k.m{box-shadow:4px 4px 0 var(--mg)}
+.s{position:relative;overflow:hidden;width:100%;aspect-ratio:9/16;max-width:440px;margin:0 auto;border-radius:20px;padding:32px 24px;display:flex;flex-direction:column;justify-content:center;gap:16px;isolation:isolate;background:var(--night)}
+.s::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;opacity:.2;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.a{position:absolute;border-radius:50%;z-index:-1;filter:blur(60px);opacity:.5}
+.acc{color:var(--or)}
+.pop{text-shadow:4px 4px 0 var(--mg)}
+.pop.o{text-shadow:4px 4px 0 var(--or)}
+.mu{color:var(--muted)}
+.stick{background:var(--paper);color:var(--ink);border:var(--line) solid var(--ink);border-radius:12px;box-shadow:var(--pop) var(--pop) 0 var(--or)}
+.stick.m{box-shadow:var(--pop) var(--pop) 0 var(--mg)}
+.burst{position:relative;display:inline-block;isolation:isolate}
+.burst::before{content:"";position:absolute;z-index:-1;inset:-34% -18%;background:var(--mg);clip-path:polygon(50% 0,59% 22%,82% 6%,76% 31%,100% 30%,82% 48%,100% 66%,75% 67%,82% 94%,59% 78%,50% 100%,41% 78%,18% 94%,25% 67%,0 66%,18% 48%,0 30%,24% 31%,18% 6%,41% 22%);transform:rotate(-6deg)}
+.burst.p::before{background:var(--paper)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="deck">
+
+<section class="s" id="s1">
+<style>
+#turn{position:relative;margin:-48px -12px -40px}
+#turn [data-hairline]{--hl-plate:var(--night);--hl-edge:var(--paper);--hl-mid:var(--hl-midc);--hl-lo:var(--hl-loc);--hl-hi:var(--or);--hairline-stroke:1.4}
+#turnread{position:absolute;right:12px;top:44px;z-index:2;font:700 13px/1 var(--f-body);color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:8px;padding:4px 8px;box-shadow:3px 3px 0 var(--or)}
+#turnera{min-height:2.8em;font-size:14px;font-weight:500;color:var(--or)}
+</style>
+<div class="a" style="width:320px;height:320px;background:var(--or);right:-120px;top:-80px"></div>
+<div class="a" style="width:260px;height:260px;background:var(--mg);left:-120px;bottom:-60px;opacity:.4"></div>
+<div id="turn"><span id="turnread">Wijs een jaar aan</span><div id="stage"></div></div>
+<p id="turnera" aria-live="polite"></p>
+<p class="k">Nov 2023 tot dec 2026</p>
+<h1 class="pop" style="font-size:56px">3 Years<br>Unwrapped</h1>
+<p style="font-size:18px;font-weight:500">Sander van Kleef</p>
+<p class="mu" style="max-width:26ch">38 maanden Power Platform, flows en AI-agents. Zet de naald op een jaar, of scroll verder.</p>
+</section>
+
+<section class="s">
+<style>.rc{padding:20px 20px 24px;transform:rotate(-1.5deg);font:500 14px/1.6 var(--f-body);font-variant-numeric:tabular-nums}.rc .l{display:flex;justify-content:space-between;border-bottom:1px dashed var(--ink);padding:4px 0}.rc .t{display:flex;justify-content:space-between;padding-top:12px;font:900 22px/1.2 var(--f-display);letter-spacing:-.02em}</style>
+<p class="k">Jouw bonnetje</p>
+<div class="rc stick">
+<p style="font:900 20px/1.2 var(--f-display);letter-spacing:-.02em;text-align:center">SOPRA STERIA, 2023 tot 2026</p>
+<p style="text-align:center;font-size:12px;margin-bottom:8px">Consultant naar senior, Power Platform en Copilot</p>
+<div class="l"><span>Maanden</span><span class="cnt">38</span></div>
+<div class="l"><span>Projecten</span><span class="cnt">9</span></div>
+<div class="l"><span>Klanten</span><span class="cnt">7</span></div>
+<div class="l"><span>Certificaten</span><span class="cnt">7</span></div>
+<div class="t"><span>Flows gebouwd</span><span class="cnt">~300</span></div>
+<p style="text-align:center;font-size:12px;margin-top:12px">Bedankt en tot ziens</p>
+</div>
+</section>
+
+<section class="s">
+<div class="a" style="width:280px;height:280px;background:var(--or);right:-140px;top:-60px;opacity:.45"></div>
+<p class="k">Jouw top genre</p>
+<h2 class="pop" style="font-size:60px">Power Automate</h2>
+<p class="mu" style="font-weight:500">In 6 van je 9 projecten</p>
+<div id="genres" style="margin-top:8px;display:grid;gap:12px"></div>
+</section>
+
+<section class="s">
+<div class="a" style="width:300px;height:300px;background:var(--mg);left:-150px;bottom:-100px;opacity:.4"></div>
+<p class="k m">Je smaak veranderde</p>
+<div id="eras" style="display:grid;gap:16px"></div>
+</section>
+
+<section class="s">
+<div class="a" style="width:340px;height:340px;background:var(--or);left:-80px;top:20%;opacity:.35"></div>
+<p class="k">Juni 2024, Brussel</p>
+<h2 style="font-size:84px"><span class="burst">Called it.</span></h2>
+<p style="font-size:18px">Op de European Power Platform Conference viel het woord <b>Copilot</b> in elke sessie. Jij zag de trend aankomen.</p>
+<p class="acc" style="font-size:18px;font-weight:700">Twee jaar later bouw je zelf AI-agents.</p>
+</section>
+
+<section class="s">
+<p class="k">Jouw top tracks</p>
+<ol id="tracks" style="list-style:none;padding:0;margin:0;display:grid;gap:16px"></ol>
+</section>
+
+<section class="s" style="background:var(--or);color:var(--ink)">
+<p class="k m">Grootste hit, maart 2026</p>
+<div><span class="big burst p cnt" style="font-size:168px;letter-spacing:-.07em">80</span></div>
+<h2 style="font-size:34px">workflows van Nintex naar Power Automate</h2>
+<p style="font-weight:500">Live bij een netbeheerder, op tijd, vóór het platform uitging. Je mooiste dag van de drie jaar.</p>
+</section>
+
+<section class="s">
+<p class="k">Jouw releases</p>
+<h2 class="pop" style="font-size:52px">7 certificaten</h2>
+<p class="mu" style="font-weight:500">2024 was je album-jaar: 4 releases</p>
+<ol id="certs" style="list-style:none;padding:0;margin:8px 0 0;display:grid;gap:4px"></ol>
+</section>
+
+<section class="s">
+<p class="k">Impact</p>
+<div><span class="big burst" style="font-size:88px">½ dag</span><p style="font-weight:500;margin-top:16px">bespaard per bid, dankzij de BID-agent</p></div>
+<div><div class="big cnt" style="font-size:64px">3</div><p class="mu" style="font-weight:500">man sterk team dat je als teamlead aanstuurde</p></div>
+<div><div class="big cnt" style="font-size:64px">3</div><p class="mu" style="font-weight:500">AI-prompts die mails categoriseren, sentiment lezen en een antwoord schrijven</p></div>
+</section>
+
+<section class="s">
+<div class="a" style="width:280px;height:280px;background:var(--or);right:-130px;top:-90px;opacity:.4"></div>
+<p class="k">Jouw werkdag</p>
+<div><div class="big acc cnt pop" style="font-size:76px">~730 uur</div><p style="font-weight:500;margin-top:4px">in meetings: ruim 30 dagen non-stop vergaderen</p></div>
+<div class="stick m" style="padding:12px 16px">
+<p style="font-weight:700">Inbox: 5 tot 10 mails per dag</p>
+<p style="font-size:14px;margin-top:4px">Tot je naamgenoot binnenkwam. Daarna 20 tot 30, feat. Sander van Kleef (de andere).</p>
+</div>
+<div>
+<p class="mu" style="font-size:14px;font-weight:700;margin-bottom:4px">Top 2 in Teams</p>
+<p style="font-weight:700;font-size:19px">1. “Zie je mijn scherm?”</p>
+<p style="font-weight:700;font-size:19px">2. “Ik moet zo door.”</p>
+</div>
+<p class="mu" style="font-size:14px">Vaste afsluiter: <b style="color:var(--text)">Vriendelijke groeten</b>. Prime time: <b style="color:var(--text)">vroege vogel</b>, je beste flows vóór 9:00.</p>
+</section>
+
+<section class="s">
+<style>.q{position:relative;background:var(--paper);color:var(--ink);border:var(--line) solid var(--ink);border-radius:20px;padding:12px 16px;box-shadow:5px 5px 0 var(--or)}.q::after{content:"";position:absolute;bottom:-11px;left:28px;width:18px;height:18px;background:inherit;border-right:var(--line) solid var(--ink);border-bottom:var(--line) solid var(--ink);transform:rotate(45deg)}.q.r::after{left:auto;right:28px}.q.mg{background:var(--mg-deep);color:var(--text);box-shadow:5px 5px 0 var(--paper)}</style>
+<p class="k">Top quotes</p>
+<div id="quotes" style="display:grid;gap:24px;margin-top:4px"></div>
+</section>
+
+<section class="s">
+<div class="a" style="width:360px;height:360px;background:var(--mg);left:-60px;top:-120px;opacity:.35"></div>
+<p class="k m">Most played, on repeat sinds 2023</p>
+<div class="q" style="padding:20px;border-radius:28px"><h2 style="font-size:40px">“We gaan het gewoon doen en we kijken wat eruit komt.”</h2></div>
+<p class="mu" style="font-weight:500;margin-top:8px">Jij, ongeveer elke week</p>
+</section>
+
+<section class="s">
+<p class="k">Fun facts</p>
+<div><span class="big acc cnt pop" style="font-size:72px">~4.900</span><p style="font-weight:500">koppen koffie, 7 per dag</p></div>
+<div><div class="big cnt" style="font-size:50px">~49.000 km</div><p class="mu" style="font-weight:500">in de auto: 1,2× de wereld rond</p></div>
+<div><div class="big" style="font-size:44px">Dagelijks</div><p class="mu" style="font-weight:500">een potje tafeltennis na de lunch</p></div>
+<div class="stick m" style="padding:14px 16px;transform:rotate(1deg)"><p class="big" style="font-size:24px">Track 404: Solution Not Found</p><p style="font-size:14px;margin-top:4px">Component library uit een solution verwijderd, app plat. De back-up redde de dag.</p></div>
+</section>
+
+<section class="s">
+<div class="a" style="width:340px;height:340px;background:var(--mg);right:-150px;top:-100px;opacity:.45"></div>
+<div class="a" style="width:240px;height:240px;background:var(--or);left:-120px;bottom:-60px;opacity:.35"></div>
+<p class="k m">Carpool karaoke, solo-editie</p>
+<div><div class="big cnt pop" style="font-size:76px">~610 uur</div><p style="font-weight:500;margin-top:4px">live in je eigen concertzaal op de snelweg</p></div>
+<div>
+<p class="mu" style="font-size:14px;font-weight:700;margin-bottom:4px">Top-artiesten in de auto</p>
+<p style="font-weight:700;font-size:20px">1. Jay-Z</p><p class="mu" style="font-size:14px;margin-bottom:4px">Anthem: Takeover</p>
+<p style="font-weight:700;font-size:20px">2. Blxst</p><p class="mu" style="font-size:14px">Anthem: Overrated</p>
+</div>
+<div>
+<p class="mu" style="font-size:14px;font-weight:700;margin-bottom:8px">Zangmeter</p>
+<div style="display:flex;justify-content:space-between;font-size:14px;font-weight:700"><span>In je hoofd</span><span class="acc">8/10</span></div>
+<div class="gr bar" style="width:80%;background:var(--or);margin:4px 0 12px"></div>
+<div style="display:flex;justify-content:space-between;font-size:14px;font-weight:700"><span>In het echt</span><span>5,5/10</span></div>
+<div class="gr bar" style="width:55%;background:var(--paper);margin-top:4px;transition-delay:.9s"></div>
+</div>
+<p class="mu" style="font-size:14px">Ook op repeat: <b style="color:var(--text)">Bureau Sport</b>, bellen met collega’s en af en toe heerlijke stilte.</p>
+</section>
+
+<section class="s">
+<style>.card{border-radius:16px;padding:20px;background:var(--mg-deep);color:var(--text);transform:rotate(1.5deg);border:var(--line) solid var(--ink);outline:6px solid var(--paper);box-shadow:12px 12px 0 var(--or)}.card .st{display:flex;justify-content:space-between;border-top:2px solid var(--ink);padding:8px 0 0;margin-top:8px;font-size:13px;font-weight:700}</style>
+<div class="a" style="width:300px;height:300px;background:var(--or);left:-100px;bottom:-80px;opacity:.45"></div>
+<p class="k">Jouw type</p>
+<div class="card fl">
+<p style="font-size:12px;font-weight:700">Kaart 1 van 1, zeldzaam</p>
+<h2 style="font-size:44px;margin:8px 0 12px">The Flow-to-Agent Evolver</h2>
+<div class="st"><span>Daadkrachtig</span><span>99</span></div>
+<div class="st"><span>Innovatief</span><span>97</span></div>
+<div class="st"><span>Behulpzaam</span><span>98</span></div>
+<p style="font-size:14px;margin-top:12px">a.k.a. <b>Mr. Sunshine</b></p>
+</div>
+</section>
+
+<section class="s">
+<div class="a" style="width:340px;height:340px;background:var(--or);right:-160px;bottom:-120px;opacity:.5"></div>
+<p class="k">Bedankt, Sopra Steria</p>
+<p style="font-size:18px;font-weight:500">Een uitstekende start van mijn carrière, en een plek vol kansen om mezelf te ontwikkelen.</p>
+<p class="mu" style="font-size:14px">Het Power Platform-team (in het bijzonder Ard Oudhuizen en Ties van den Wijngaard), William Wolbers, Bart Wesselink, Edwin Rienstra en de hele Microsoft en IBM Area.</p>
+<p class="k m" style="margin-top:16px">Next up</p>
+<h2 class="pop o" style="font-size:72px">Sogeti</h2>
+<p class="acc" style="font-size:18px;font-weight:700">Meer focus op AI en klantwerk.</p>
+</section>
+
+</main>
+
+<style>
+.bar{height:14px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(18px,-22px) scale(1.18)}}
+@keyframes print{from{clip-path:inset(0 0 100% 0);transform:translateY(-30px) rotate(-1.5deg)}to{transform:rotate(-1.5deg)}}
+@keyframes flip{from{opacity:0;transform:perspective(800px) rotateY(80deg) scale(.85)}60%{opacity:1}to{transform:rotate(1.5deg)}}
+@keyframes drop{from{opacity:0;transform:translateY(-40px) rotate(calc(var(--r) * 4))}to{opacity:1;transform:rotate(var(--r))}}
+@keyframes boing{0%{transform:scale(.2) rotate(-30deg)}70%{transform:scale(1.08) rotate(-4deg)}100%{transform:scale(1) rotate(-6deg)}}
+.s .a{animation:drift 9s ease-in-out infinite}
+.s .a+.a{animation-duration:12s;animation-direction:reverse}
+html{scroll-snap-type:y proximity}
+body.js #deck{padding:24px 12px 48px}
+body.js .s{scroll-snap-align:center;margin-bottom:28px}
+body.js .s.on>:not(.a):not(style){animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+body.js .s.on>:nth-child(3){animation-delay:.12s}body.js .s.on>:nth-child(4){animation-delay:.24s}body.js .s.on>:nth-child(5){animation-delay:.36s}body.js .s.on>:nth-child(6){animation-delay:.48s}body.js .s.on>:nth-child(7){animation-delay:.6s}
+body.js .s.on>.rc:not(.a):not(style){animation:print 1.4s steps(14) .3s both}
+body.js .s.on>.fl:not(.a):not(style){animation:flip 1s cubic-bezier(.2,.8,.2,1) .25s both}
+body.js .s.on .burst::before{animation:boing .7s cubic-bezier(.3,1.4,.5,1) .35s both}
+body.js .s .dr{opacity:0}body.js .s.on .dr{animation:drop .6s cubic-bezier(.3,1.4,.5,1) both}
+body.js .s .gr{transform-origin:left;transform:scaleX(0);transition:transform .9s cubic-bezier(.2,.8,.2,1) .5s}
+body.js .s.on .gr{transform:scaleX(1)}
+body.js .s:not(.on) .gr{transition:none}
+#top{position:fixed;right:16px;bottom:16px;z-index:9;width:48px;height:48px;border-radius:50%;border:var(--line) solid var(--ink);background:var(--paper);color:var(--ink);font:700 20px var(--f-body);cursor:pointer;box-shadow:4px 4px 0 var(--or);opacity:0;pointer-events:none;transition:opacity .3s,transform .15s}
+#top.v{opacity:1;pointer-events:auto}
+#top:active{transform:translate(2px,2px)}
+#top:focus-visible{outline:3px solid var(--or);outline-offset:3px;transition:none}
+@media(max-width:480px){body.js #deck{padding:0}body.js .s{border-radius:0;margin-bottom:0}}
+@media (prefers-reduced-motion:reduce){body.js .s .gr{transform:none}body.js .s .dr{opacity:1}}
+</style>
+<script id="hl-kernel">/* hairline kernel sha256:346b48bdef2cdfafd5343eba01494255cf75f9c078e6fcd1aafc62bab62980a1 */
+/*
+ * HL: everything a figure may call. Read this index; the code under it is the
+ * package's src/core, unchanged, and a figure should not need to read it.
+ *
+ * Every figure is drawn in a 400 × 320 viewBox. World space is x/y on the
+ * ground and z up. Plates are filled with the ground colour and painted back
+ * to front, so a nearer one covers a farther one: append in that order. At
+ * the default camera, Cam(45, 0.5, S), +x runs down to the right and +y down
+ * to the left, so the corner with the largest x and y is nearest the viewer:
+ * append by ascending x + y, from the far corner (smallest x and y) to it.
+ *
+ * Camera
+ *   Cam(azDeg, k, S)                       a camera: azimuth in degrees, k = sin(elevation) (0.5 is the 2:1 view), S = scale
+ *   fit(C, points, cx, cy)                 centres the box of [x, y, z] points on (cx, cy); call it once, before proj
+ *                                          it only centres, it never scales: choose S by trying values, with the most extreme pose in points.
+ *                                          The six figures use S 1.42 to 2.12; the boxes they fit come out 230 to 310 wide and 180 to 245 tall
+ *   proj(C)                                returns P(x, y, z), which gives [sx, sy]
+ *   unproj(C, sx, sy, z)                   the world [x, y] under a screen point, on the plane at height z
+ *   facing(C)                              returns front(sample): whether a ring sample faces the camera
+ * Rounded solids
+ *   rrect(u0, v0, u1, v1, r, n)            a rounded rectangle, as a ring of samples {u, v, nu, nv}
+ *   circ(R, n)                             a circle, as a ring
+ *   rings(x0, y0, x1, y1, r, b)            [ring, inner]: a rounded footprint and its crease ring, inset by b
+ *                                          r, the corner radius, is cut to half the shorter side. b, the crease's inset in world units
+ *                                          (0.6 to 2.2 in the figures), must stay under half the shorter side or the crease turns inside out
+ *   prism(P, front, ring, inner, z0, z1)   {sil, crease}: a solid standing from z0 to z1, as two path strings
+ *   ringAt(P, ring, z)                     the ring's points, projected at height z
+ *   run(ring, keep)                        the one cyclic run of samples that pass keep
+ *   hull(points)                           the convex hull of screen points
+ *   extremes(P, ring)                      [left, right, nearest] samples: where dashed drops fall from
+ *   fillet(points, radii, n)               rounds every vertex of a closed polygon; returns the new points
+ *                                          radii is an array, one radius per vertex, each cut to half its shorter edge; a single number gives NaN.
+ *                                          n is the steps round each corner, default 4: each vertex becomes n + 1 points
+ *   ghost(P, front, ring, z0, depth)       a reflection's path {d, y0, y1}; reflect() draws it for you
+ * Paths and numbers
+ *   poly(points)                           a closed path string
+ *   open(points)                           an open polyline string
+ *   seg(a, b)                              one segment between two screen points [sx, sy], as its own subpath; project world points with P first
+ *   clamp(v, a, b)
+ *   lerp(a, b, t)
+ *   rad(deg)
+ *   r2(n)                                  two decimals
+ * The continuous clock: one spring per moving number
+ *   spring(x, opts)                        at rest on x; write .t to retarget; opts {k, c, m, eps}, default k 100, c 18, m 1
+ *   stepS(sp, dt)                          advances by dt seconds; returns whether it is still moving
+ * The discrete clock: a 700ms tween on (.32, .72, 0, 1)
+ *   tween(v, dur)                          at rest on v; dur defaults to 700 (ms)
+ *   tset(tw, to, now, delay)               retargets from where it is, after delay ms: the stagger
+ *                                          the same target again does nothing, so calling it on every pointer move is safe
+ *   tval(tw, now)                          its value at now
+ *   tdone(tw, now)                         whether it has landed
+ *   bezier(x1, y1, x2, y2)                 a CSS cubic-bezier, as a function of progress
+ *   EASE_LIFT                              the lift curve itself
+ *   reducedMotion()                        true when the reader asked for less motion; springs and tweens already land at once
+ *   setReducedMotion(on)                   the loop's business, not a figure's
+ * Drawing
+ *   mk(tag, attrs, parent)                 one svg element: the only way a figure makes a node
+ *   solid(parent)                          {g, sil, cr}: a group holding a silhouette path and a crease path
+ *   put(solid, paths)                      writes prism()'s {sil, crease} into solid()'s {sil, cr}: sil into sil, crease into cr
+ *   flatDot(parent, C, r, cls)             a dot lying on the ground plane; cls is "dot", "dot m" or "dot off"
+ *   place(el, point)                       moves a dot or a circle to [sx, sy]
+ *   reflect(svg, parent, P, front, ring, z0, depth)   a fading mirror under a solid
+ *   fade(svg, y0, y1, a0)                  a vertical fade, as a mask; returns the value for a mask attribute
+ * Life
+ *   register(stage, tick)                  joins the one frame loop; tick(dt in seconds, now in ms) returns true to ask for another frame; gives {wake, unregister}
+ *   pointer(stage, handlers)               {move(point), down(point), leave()}, points in viewBox units; returns its disposer
+ *   disposer()                             {add, on, dispose}: collects tear-down, so destroy is bag.dispose
+ * The bench's business, not a figure's
+ *   css(lightDark)
+ *   inject(root)
+ *   tour(stage, stops, onStop)             an unseen pointer that walks the stops, [x, y] in viewBox units or null to leave, and gives way to a real one; onStop(i) on each arrival; returns {stop}
+ *   LAP                                    the default stops: a diamond around the centre, then a leave
+ *
+ * Classes, on path, polygon, ellipse and line. They are the whole palette; a
+ * figure sets no colour, width or fill of its own.
+ *     (none)   filled with the ground colour, medium stroke
+ *     sil      the silhouette's stroke        hi    the bright stroke: the only highlight
+ *     lo       the dim stroke                 nf    no fill        fo   fill only, no stroke
+ *     dash     a dashed guide
+ *     dot      a bright dot                   dot m   a medium dot     dot off   a dim dot
+ */
+var HL = (() => {
+  var __defProp = Object.defineProperty;
+  var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
+  var __getOwnPropNames = Object.getOwnPropertyNames;
+  var __hasOwnProp = Object.prototype.hasOwnProperty;
+  var __export = (target, all) => {
+    for (var name in all)
+      __defProp(target, name, { get: all[name], enumerable: true });
+  };
+  var __copyProps = (to, from, except, desc) => {
+    if (from && typeof from === "object" || typeof from === "function") {
+      for (let key of __getOwnPropNames(from))
+        if (!__hasOwnProp.call(to, key) && key !== except)
+          __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });
+    }
+    return to;
+  };
+  var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
+
+  // packages/hairline/src/core/kernel.ts
+  var kernel_exports = {};
+  __export(kernel_exports, {
+    Cam: () => Cam,
+    EASE_LIFT: () => EASE_LIFT,
+    LAP: () => LAP,
+    bezier: () => bezier,
+    circ: () => circ,
+    clamp: () => clamp,
+    css: () => css,
+    disposer: () => disposer,
+    extremes: () => extremes,
+    facing: () => facing,
+    fade: () => fade,
+    fillet: () => fillet,
+    fit: () => fit,
+    flatDot: () => flatDot,
+    ghost: () => ghost,
+    hull: () => hull,
+    inject: () => inject,
+    lerp: () => lerp,
+    mk: () => mk,
+    open: () => open,
+    place: () => place,
+    pointer: () => pointer,
+    poly: () => poly,
+    prism: () => prism,
+    proj: () => proj,
+    put: () => put,
+    r2: () => r2,
+    rad: () => rad,
+    reducedMotion: () => reducedMotion,
+    reflect: () => reflect,
+    register: () => register,
+    ringAt: () => ringAt,
+    rings: () => rings,
+    rrect: () => rrect,
+    run: () => run,
+    seg: () => seg,
+    setReducedMotion: () => setReducedMotion,
+    solid: () => solid,
+    spring: () => spring,
+    stepS: () => stepS,
+    tdone: () => tdone,
+    tour: () => tour,
+    tset: () => tset,
+    tval: () => tval,
+    tween: () => tween,
+    unproj: () => unproj
+  });
+
+  // packages/hairline/src/core/iso.ts
+  var clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  var lerp = (a, b, t) => a + (b - a) * t;
+  var rad = (d) => d * Math.PI / 180;
+  var r2 = (n) => Math.round(n * 100) / 100;
+  var poly = (pts) => "M" + pts.map((p) => r2(p[0]) + " " + r2(p[1])).join("L") + "Z";
+  var seg = (a, b) => `M${r2(a[0])} ${r2(a[1])}L${r2(b[0])} ${r2(b[1])}`;
+  var open = (pts) => pts.length < 2 ? "" : "M" + pts.map((p) => r2(p[0]) + " " + r2(p[1])).join("L");
+  var Cam = (azDeg, k, S) => ({ az: rad(azDeg), k, S, ox: 0, oy: 0 });
+  function proj(C) {
+    const c = Math.cos(C.az), s = Math.sin(C.az), zf = Math.sqrt(1 - C.k * C.k);
+    return (x, y, z) => {
+      const X = x * c - y * s, Y = x * s + y * c;
+      return [C.ox + C.S * X, C.oy + C.S * (Y * C.k - z * zf)];
+    };
+  }
+  function unproj(C, sx, sy, z) {
+    const c = Math.cos(C.az), s = Math.sin(C.az), zf = Math.sqrt(1 - C.k * C.k);
+    const X = (sx - C.ox) / C.S, Y = ((sy - C.oy) / C.S + z * zf) / C.k;
+    return [X * c + Y * s, -X * s + Y * c];
+  }
+  function fit(C, pts, cx, cy) {
+    C.ox = 0;
+    C.oy = 0;
+    const P = proj(C);
+    let a = 1e9, b = -1e9, c = 1e9, d = -1e9;
+    for (const p of pts) {
+      const q = P(p[0], p[1], p[2]);
+      a = Math.min(a, q[0]);
+      b = Math.max(b, q[0]);
+      c = Math.min(c, q[1]);
+      d = Math.max(d, q[1]);
+    }
+    C.ox = cx - (a + b) / 2;
+    C.oy = cy - (c + d) / 2;
+  }
+  function rrect(u0, v0, u1, v1, r, n = 4) {
+    r = Math.max(0, Math.min(r, (u1 - u0) / 2, (v1 - v0) / 2));
+    const out = [];
+    for (const [cu, cv, a0] of [[u1 - r, v1 - r, 0], [u0 + r, v1 - r, 90], [u0 + r, v0 + r, 180], [u1 - r, v0 + r, 270]])
+      for (let k = 0; k <= n; k++) {
+        const a = rad(a0 + 90 * k / n), ca = Math.cos(a), sa = Math.sin(a);
+        out.push({ u: cu + r * ca, v: cv + r * sa, nu: ca, nv: sa });
+      }
+    return out;
+  }
+  function circ(R, n = 96) {
+    const out = [];
+    for (let k = 0; k < n; k++) {
+      const a = k / n * Math.PI * 2, ca = Math.cos(a), sa = Math.sin(a);
+      out.push({ u: R * ca, v: R * sa, nu: ca, nv: sa });
+    }
+    return out;
+  }
+  function hull(input) {
+    const pts = input.slice().sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+    const x = (o, a, b) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
+    const lo = [], up = [];
+    for (const p of pts) {
+      while (lo.length > 1 && x(lo[lo.length - 2], lo[lo.length - 1], p) <= 0) lo.pop();
+      lo.push(p);
+    }
+    for (let i = pts.length - 1; i >= 0; i--) {
+      const p = pts[i];
+      while (up.length > 1 && x(up[up.length - 2], up[up.length - 1], p) <= 0) up.pop();
+      up.push(p);
+    }
+    lo.pop();
+    up.pop();
+    return lo.concat(up);
+  }
+  var ringAt = (P, ring, z) => ring.map((q) => P(q.u, q.v, z));
+  var facing = (C) => {
+    const s = Math.sin(C.az), c = Math.cos(C.az);
+    return (q) => q.nu * s + q.nv * c >= -1e-6;
+  };
+  function run(ring, keep) {
+    const n = ring.length;
+    let s = -1;
+    for (let i = 0; i < n; i++) if (keep(ring[i]) && !keep(ring[(i + n - 1) % n])) {
+      s = i;
+      break;
+    }
+    if (s < 0) return keep(ring[0]) ? ring.slice() : [];
+    const out = [];
+    for (let k = 0; k < n && keep(ring[(s + k) % n]); k++) out.push(ring[(s + k) % n]);
+    return out;
+  }
+  function prism(P, front, ring, inner, z0, z1) {
+    return {
+      sil: poly(hull(ringAt(P, ring, z1).concat(ringAt(P, ring, z0)))),
+      crease: inner ? open(ringAt(P, run(inner, front), z1)) : ""
+    };
+  }
+  var rings = (x0, y0, x1, y1, r, b) => [
+    rrect(x0, y0, x1, y1, r),
+    rrect(x0 + b, y0 + b, x1 - b, y1 - b, Math.max(0.3, r - b))
+  ];
+  function extremes(P, ring) {
+    const pr = ring.map((q) => P(q.u, q.v, 0));
+    let a = 0, b = 0, c = 0;
+    pr.forEach((p, k) => {
+      if (p[0] < pr[a][0]) a = k;
+      if (p[0] > pr[b][0]) b = k;
+      if (p[1] > pr[c][1]) c = k;
+    });
+    return [ring[a], ring[b], ring[c]];
+  }
+  function fillet(pts, rs, n = 4) {
+    const m = pts.length, out = [];
+    for (let i = 0; i < m; i++) {
+      const a = pts[(i + m - 1) % m], p = pts[i], b = pts[(i + 1) % m];
+      const la = Math.hypot(a[0] - p[0], a[1] - p[1]), lb = Math.hypot(b[0] - p[0], b[1] - p[1]);
+      const t = Math.min(rs[i], la / 2, lb / 2);
+      const p1 = [p[0] + (a[0] - p[0]) / la * t, p[1] + (a[1] - p[1]) / la * t];
+      const p2 = [p[0] + (b[0] - p[0]) / lb * t, p[1] + (b[1] - p[1]) / lb * t];
+      for (let k = 0; k <= n; k++) {
+        const s = k / n, w = 1 - s;
+        out.push([w * w * p1[0] + 2 * w * s * p[0] + s * s * p2[0], w * w * p1[1] + 2 * w * s * p[1] + s * s * p2[1]]);
+      }
+    }
+    return out;
+  }
+  function ghost(P, front, ring, z0, depth) {
+    const f = run(ring, front), lowP = ringAt(P, f, z0 - depth);
+    return {
+      d: open(lowP) + [f[0], f[f.length - 1]].map((q) => seg(P(q.u, q.v, z0), P(q.u, q.v, z0 - depth))).join(""),
+      y0: Math.min(...ringAt(P, f, z0).map((p) => p[1])),
+      y1: Math.max(...lowP.map((p) => p[1])) + 2
+    };
+  }
+
+  // packages/hairline/src/core/motion.ts
+  var reduced = false;
+  var setReducedMotion = (on) => {
+    reduced = on;
+  };
+  var reducedMotion = () => reduced;
+  function spring(x, o = {}) {
+    return { x, v: 0, t: x, k: o.k ?? 100, c: o.c ?? 18, m: o.m ?? 1, eps: o.eps ?? 0.01 };
+  }
+  function stepS(sp, dt) {
+    if (reduced) {
+      sp.x = sp.t;
+      sp.v = 0;
+      return false;
+    }
+    const n = Math.max(1, Math.ceil(dt * 240)), h = dt / n;
+    for (let i = 0; i < n; i++) {
+      const a = (-sp.k * (sp.x - sp.t) - sp.c * sp.v) / sp.m;
+      sp.v += a * h;
+      sp.x += sp.v * h;
+    }
+    if (Math.abs(sp.x - sp.t) < sp.eps && Math.abs(sp.v) < sp.eps * 10) {
+      sp.x = sp.t;
+      sp.v = 0;
+      return false;
+    }
+    return true;
+  }
+  function bezier(x1, y1, x2, y2) {
+    const cx = 3 * x1, bx = 3 * (x2 - x1) - cx, ax = 1 - cx - bx;
+    const cy = 3 * y1, by = 3 * (y2 - y1) - cy, ay = 1 - cy - by;
+    const X = (u) => ((ax * u + bx) * u + cx) * u;
+    const Y = (u) => ((ay * u + by) * u + cy) * u;
+    const dX = (u) => (3 * ax * u + 2 * bx) * u + cx;
+    return (t) => {
+      if (t <= 0) return 0;
+      if (t >= 1) return 1;
+      let u = t;
+      for (let i = 0; i < 8; i++) {
+        const e = X(u) - t;
+        if (Math.abs(e) < 1e-5) break;
+        const d = dX(u);
+        if (Math.abs(d) < 1e-6) break;
+        u -= e / d;
+      }
+      if (!(u >= 0 && u <= 1) || Math.abs(X(u) - t) > 1e-4) {
+        let lo = 0, hi = 1;
+        u = t;
+        for (let i = 0; i < 24; i++) {
+          if (X(u) < t) lo = u;
+          else hi = u;
+          u = (lo + hi) / 2;
+        }
+      }
+      return Y(u);
+    };
+  }
+  var EASE_LIFT = bezier(0.32, 0.72, 0, 1);
+  var tween = (v, dur = 700) => ({ from: v, to: v, t0: -1e9, dur });
+  var tval = (tw, now) => {
+    const p = clamp((now - tw.t0) / tw.dur, 0, 1);
+    return tw.from + (tw.to - tw.from) * (reduced ? 1 : EASE_LIFT(p));
+  };
+  var tset = (tw, to, now, delay) => {
+    if (tw.to === to) return;
+    tw.from = tval(tw, now);
+    tw.to = to;
+    tw.t0 = now + delay;
+  };
+  var tdone = (tw, now) => reduced || now >= tw.t0 + tw.dur;
+
+  // packages/hairline/src/core/stage.ts
+  var NS = "http://www.w3.org/2000/svg";
+  function mk(tag, attrs, parent) {
+    const e = document.createElementNS(NS, tag);
+    if (attrs) for (const k in attrs) e.setAttribute(k, String(attrs[k]));
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function solid(parent) {
+    const g = mk("g", {}, parent);
+    return { g, sil: mk("path", { class: "sil" }, g), cr: mk("path", { class: "nf lo" }, g) };
+  }
+  var put = (el, s) => {
+    el.sil.setAttribute("d", s.sil);
+    el.cr.setAttribute("d", s.crease);
+  };
+  var flatDot = (parent, C, r, cls) => mk("ellipse", { rx: r2(r * C.S), ry: r2(r * C.S * C.k), class: cls }, parent);
+  var place = (el, q) => {
+    el.setAttribute("cx", String(r2(q[0])));
+    el.setAttribute("cy", String(r2(q[1])));
+  };
+  var fid = 0;
+  function fade(svg, y0, y1, a0 = 0.7) {
+    const id = "hl-fd" + ++fid, defs = mk("defs", {}, svg);
+    const lg = mk("linearGradient", { id: id + "g", gradientUnits: "userSpaceOnUse", x1: 0, y1: r2(y0), x2: 0, y2: r2(y1) }, defs);
+    mk("stop", { offset: 0, "stop-color": "#fff", "stop-opacity": a0 }, lg);
+    mk("stop", { offset: 1, "stop-color": "#fff", "stop-opacity": 0 }, lg);
+    const m = mk("mask", { id, maskUnits: "userSpaceOnUse", x: 0, y: 0, width: 400, height: 320 }, defs);
+    mk("rect", { x: 0, y: 0, width: 400, height: 320, fill: `url(#${id}g)` }, m);
+    return `url(#${id})`;
+  }
+  function reflect(svg, parent, P, front, ring, z0, depth) {
+    const r = ghost(P, front, ring, z0, depth);
+    const gh = mk("g", { class: "ghost", mask: fade(svg, r.y0, r.y1) }, parent);
+    mk("path", { d: r.d }, gh);
+  }
+  var boards = [];
+  var byStage = /* @__PURE__ */ new Map();
+  var raf = 0;
+  var last = 0;
+  var io = null;
+  var rm = null;
+  function frame() {
+    const now = performance.now();
+    const dt = Math.min(0.05, Math.max(0, (now - last) / 1e3));
+    last = now;
+    let any = false;
+    for (const b of boards.slice()) if (b.vis && b.awake) {
+      try {
+        b.awake = !!b.tick(dt, now);
+      } catch (err) {
+        b.awake = false;
+        setTimeout(() => {
+          throw err;
+        });
+      }
+      any = any || b.awake;
+    }
+    raf = any ? requestAnimationFrame(frame) : 0;
+  }
+  function wake(b) {
+    b.awake = true;
+    if (!raf) {
+      last = performance.now();
+      raf = requestAnimationFrame(frame);
+    }
+  }
+  var onMotion = () => {
+    setReducedMotion(!!rm?.matches);
+    boards.forEach(wake);
+  };
+  function start() {
+    if (io) return;
+    io = new IntersectionObserver((es) => {
+      for (const e of es) {
+        const set = byStage.get(e.target);
+        if (!set) continue;
+        for (const b of set) {
+          b.vis = e.isIntersecting;
+          if (b.vis) wake(b);
+        }
+      }
+    }, { rootMargin: "80px" });
+    rm = matchMedia("(prefers-reduced-motion: reduce)");
+    setReducedMotion(rm.matches);
+    rm.addEventListener("change", onMotion);
+  }
+  function stop() {
+    if (raf) cancelAnimationFrame(raf);
+    raf = 0;
+    io?.disconnect();
+    io = null;
+    rm?.removeEventListener("change", onMotion);
+    rm = null;
+  }
+  function register(stage, tick) {
+    start();
+    const b = { stage, tick, vis: false, awake: true };
+    boards.push(b);
+    const peers = byStage.get(stage);
+    if (peers) {
+      for (const p of peers) b.vis = p.vis;
+      peers.add(b);
+      if (b.vis) wake(b);
+    } else {
+      byStage.set(stage, /* @__PURE__ */ new Set([b]));
+      io.observe(stage);
+    }
+    tick(0, performance.now());
+    let gone = false;
+    return {
+      wake: () => {
+        if (!gone) wake(b);
+      },
+      unregister: () => {
+        if (gone) return;
+        gone = true;
+        boards = boards.filter((x) => x !== b);
+        const set = byStage.get(stage);
+        if (set) {
+          set.delete(b);
+          if (!set.size) {
+            byStage.delete(stage);
+            io?.unobserve(stage);
+          }
+        }
+        if (!boards.length) stop();
+      }
+    };
+  }
+  var handlers = /* @__PURE__ */ new WeakMap();
+  var touring = /* @__PURE__ */ new WeakMap();
+  function pointer(stage, on) {
+    handlers.set(stage, on);
+    let tm = 0;
+    const pt = (e) => {
+      const r = stage.getBoundingClientRect();
+      return [(e.clientX - r.left) / r.width * 400, (e.clientY - r.top) / r.height * 320];
+    };
+    const move = (e) => {
+      clearTimeout(tm);
+      touring.get(stage)?.hold();
+      on.move(pt(e), e);
+    };
+    const down = (e) => {
+      clearTimeout(tm);
+      touring.get(stage)?.hold();
+      if (e.pointerType !== "mouse") stage.releasePointerCapture?.(e.pointerId);
+      if (on.down) on.down(pt(e), e);
+      else on.move(pt(e), e);
+    };
+    const leave = (e) => {
+      clearTimeout(tm);
+      tm = window.setTimeout(() => {
+        on.leave(e);
+        touring.get(stage)?.release();
+      }, e.pointerType === "mouse" ? 0 : 1400);
+    };
+    stage.addEventListener("pointermove", move);
+    stage.addEventListener("pointerdown", down);
+    stage.addEventListener("pointerleave", leave);
+    return () => {
+      clearTimeout(tm);
+      if (handlers.get(stage) === on) handlers.delete(stage);
+      stage.removeEventListener("pointermove", move);
+      stage.removeEventListener("pointerdown", down);
+      stage.removeEventListener("pointerleave", leave);
+    };
+  }
+  var LAP = [[128, 150], [200, 118], [272, 150], [200, 206], null];
+  var TRAVEL = 900;
+  var DWELL = 1200;
+  var REST = 1800;
+  var RESUME = 1200;
+  var STAGGER = 450;
+  var GHOST = { pointerType: "ghost" };
+  var started = 0;
+  function entry([x, y]) {
+    const dx = x - 200, dy = y - 160;
+    if (!dx && !dy) return [200, 320];
+    const k = Math.min(dx ? (dx > 0 ? 200 : -200) / dx : Infinity, dy ? (dy > 0 ? 160 : -160) / dy : Infinity);
+    return [200 + dx * k, 160 + dy * k];
+  }
+  function tour(stage, stops, onStop) {
+    let i = 0;
+    let wait = RESUME + STAGGER * (started++ % 4);
+    let t = -1;
+    let at = null;
+    let origin = [200, 320];
+    let hand = false, keys = stage.contains(stage.ownerDocument.activeElement);
+    let gone = false;
+    const leave = () => {
+      at = null;
+      t = -1;
+      handlers.get(stage)?.leave(GHOST);
+    };
+    const tick = (dt) => {
+      if (hand || keys || !stops.length) return false;
+      if (reducedMotion()) {
+        if (at) leave();
+        return false;
+      }
+      if (wait > 0) {
+        wait -= dt * 1e3;
+        return true;
+      }
+      const stop2 = stops[i];
+      if (stop2 === null) {
+        if (at) leave();
+        onStop?.(i);
+        i = (i + 1) % stops.length;
+        wait = REST;
+        return true;
+      }
+      const h = handlers.get(stage);
+      if (!h) return true;
+      if (t < 0) {
+        origin = at ?? entry(stop2);
+        t = 0;
+      }
+      t = Math.min(TRAVEL, t + dt * 1e3);
+      const k = EASE_LIFT(t / TRAVEL);
+      at = [origin[0] + (stop2[0] - origin[0]) * k, origin[1] + (stop2[1] - origin[1]) * k];
+      h.move(at, GHOST);
+      if (t < TRAVEL) return true;
+      onStop?.(i);
+      i = (i + 1) % stops.length;
+      t = -1;
+      wait = DWELL;
+      return true;
+    };
+    const take = () => {
+      at = null;
+      t = -1;
+    };
+    const give = () => {
+      if (hand || keys) return;
+      i = 0;
+      t = -1;
+      wait = RESUME;
+      board.wake();
+    };
+    const me = {
+      hold: () => {
+        hand = true;
+        take();
+      },
+      release: () => {
+        if (!hand) return;
+        hand = false;
+        give();
+      }
+    };
+    const focusIn = () => {
+      keys = true;
+      take();
+    };
+    const focusOut = (e) => {
+      if (keys && !stage.contains(e.relatedTarget)) {
+        keys = false;
+        give();
+      }
+    };
+    stage.addEventListener("focusin", focusIn);
+    stage.addEventListener("focusout", focusOut);
+    touring.set(stage, me);
+    const board = register(stage, tick);
+    return {
+      stop: () => {
+        if (gone) return;
+        gone = true;
+        board.unregister();
+        stage.removeEventListener("focusin", focusIn);
+        stage.removeEventListener("focusout", focusOut);
+        if (touring.get(stage) === me) touring.delete(stage);
+        if (at) leave();
+      }
+    };
+  }
+  function disposer() {
+    let fns = [];
+    return {
+      add: (fn) => {
+        fns.push(fn);
+      },
+      on: (target, type, fn, opts) => {
+        const h = fn;
+        target.addEventListener(type, h, opts);
+        fns.push(() => target.removeEventListener(type, h, opts));
+      },
+      dispose: () => {
+        const run2 = fns;
+        fns = [];
+        for (let i = run2.length - 1; i >= 0; i--) run2[i]();
+      }
+    };
+  }
+
+  // packages/hairline/src/core/styles.ts
+  var LIGHT = { plate: "#ffffff", hi: "#232327", edge: "#a4a4ac", mid: "#c3c3c9", lo: "#e0e0e4" };
+  var DARK = { plate: "#08090a", hi: "#d0d6e0", edge: "#5b5d64", mid: "#3e3e44", lo: "#29292d" };
+  var KEYS = ["plate", "hi", "edge", "mid", "lo"];
+  var vars = (p) => KEYS.map((k) => `--hl-${k}:var(--hairline-${k},${p[k]});`).join("");
+  var EASE = "cubic-bezier(0.5,0,0.1,1)";
+  var SVG = ":where([data-hairline]>svg)";
+  function css(lightDark) {
+    const both = Object.fromEntries(KEYS.map((k) => [k, `light-dark(${LIGHT[k]},${DARK[k]})`]));
+    return [
+      // the box, and the palette: light unless something below says otherwise
+      `:where([data-hairline]){display:block;position:relative;aspect-ratio:5/4;touch-action:pan-y;user-select:none;-webkit-user-select:none;--hl-sw:var(--hairline-stroke,0.9);${vars(LIGHT)}}`,
+      // the page's color-scheme
+      lightDark ? `:where([data-hairline]){${vars(both)}}` : "",
+      // an ancestor that says dark
+      `:where(.dark,[data-theme="dark"]) :where([data-hairline]){${vars(DARK)}}`,
+      // the figure's own theme option
+      `:where([data-hairline][data-hairline-theme="light"]){${vars(LIGHT)}}`,
+      `:where([data-hairline][data-hairline-theme="dark"]){${vars(DARK)}}`,
+      `:where([data-hairline]:focus-visible){outline:1.5px solid var(--hl-hi);outline-offset:2px}`,
+      `${SVG}{position:absolute;inset:0;width:100%;height:100%;display:block}`,
+      // Riffle's live region: read, not seen
+      `:where([data-hairline]>[data-hairline-live]){position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}`,
+      // the drawing: plates are filled with the plate colour and painted back to front
+      `${SVG} :where(path,polygon,ellipse,line){fill:var(--hl-plate);stroke:var(--hl-mid);stroke-width:var(--hl-sw);vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round;transition:stroke 260ms ${EASE}}`,
+      `${SVG} :where(.nf){fill:none}`,
+      `${SVG} :where(.fo){stroke:none}`,
+      `${SVG} :where(.sil){stroke:var(--hl-edge)}`,
+      `${SVG} :where(.hi){stroke:var(--hl-hi)}`,
+      `${SVG} :where(.lo){stroke:var(--hl-lo)}`,
+      `${SVG} :where(.dash){stroke-dasharray:1 3}`,
+      `${SVG} :where(.dot){stroke:none;fill:var(--hl-hi);transition:fill 260ms ${EASE}}`,
+      `${SVG} :where(.dot.m){fill:var(--hl-edge)}`,
+      `${SVG} :where(.dot.off){fill:var(--hl-lo)}`,
+      `${SVG} :where(.ghost path){fill:none;stroke:var(--hl-mid)}`
+    ].join("");
+  }
+  var done = /* @__PURE__ */ new WeakSet();
+  function inject(root) {
+    if (done.has(root)) return;
+    done.add(root);
+    const doc = root.nodeType === 9 ? root : root.ownerDocument;
+    const win = doc.defaultView;
+    const text = css(!!win?.CSS?.supports?.("color", "light-dark(#000,#fff)"));
+    if (win && "adoptedStyleSheets" in root) {
+      try {
+        const sheet = new win.CSSStyleSheet();
+        sheet.replaceSync(text);
+        root.adoptedStyleSheets = [...root.adoptedStyleSheets, sheet];
+        return;
+      } catch {
+      }
+    }
+    const style = doc.createElement("style");
+    style.setAttribute("data-hairline-style", "");
+    style.textContent = text;
+    (root.nodeType === 9 ? doc.head ?? doc.documentElement : root).appendChild(style);
+  }
+  return __toCommonJS(kernel_exports);
+})();
+/* /hairline kernel */
+</script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const genres=[["Power Automate",6],["SharePoint",5],["Power Apps",4],["Dataverse",3],["Copilot Studio",2]];
+$('genres').innerHTML=genres.map(([n,v],i)=>`<div><div style="display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-bottom:4px"><span>${n}</span><span class="mu">${v}</span></div><div class="gr bar" style="width:${v/6*100}%;background:${i?'var(--paper)':'var(--or)'};transition-delay:${.5+i*.12}s"></div></div>`).join('');
+const eras=[["Nov 2023","Start bij Ordina"],["2024","Flows en dashboards, Ordina (Sopra Steria Remix)"],["2025","Het Nintex-killer-jaar"],["Okt 2025","Level up: Senior Consultant en Developer",1],["2026","Het tijdperk van AI-agents",1]];
+$('eras').innerHTML=eras.map(([y,t,a])=>`<div><div class="big ${a?'acc pop':''}" style="font-size:40px">${y}</div><div class="mu" style="font-weight:500;margin-top:4px">${t}</div></div>`).join('');
+const tracks=[["Nintex naar Power Automate","Netbeheerder, 14 maanden"],["Compliance-app","Intern, 17 maanden: je langste track"],["BID Office Agent","Intern, als teamlead"],["Nieuwsflits-agent","Overheid, Copilot Studio"],["Applicatieregister","Overheid, Dataverse"]];
+$('tracks').innerHTML=tracks.map(([t,m],i)=>`<li style="display:flex;gap:16px;align-items:center"><span class="big" style="flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;font-size:28px;letter-spacing:-.02em;background:${i?'var(--paper)':'var(--or)'};color:var(--ink);border:var(--line) solid var(--ink);box-shadow:3px 3px 0 ${i?'var(--or)':'var(--mg)'}">${i+1}</span><span><b style="font-size:19px">${t}</b><br><span class="mu" style="font-size:14px">${m}</span></span></li>`).join('');
+const certs=[["PL-100","Feb 2024"],["PL-200","Apr 2024"],["AI-900","Sep 2024"],["PSM I","Okt 2024"],["AI-102","Jan 2025"],["Agent Academy","Mei 2026"],["GH-300, GitHub Copilot","Jul 2026"]];
+$('certs').innerHTML=certs.map(([n,d],i)=>`<li style="display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule)"><span class="mu" style="width:20px;font-size:13px">${i+1}</span><span style="flex:1;font-weight:700">${n}</span><span class="mu" style="font-size:13px">${d}</span></li>`).join('');
+const quotes=[["Enorm bedankt voor het overzetten van alle workflows.","Developer, netbeheerder",-2,''],["Heel scherp in het bewaken van de scope.","CISO",1.5,'r'],["Klasse gedaan!","Voor het binnenhalen van een nieuwe opdracht",-1,''],["Het is toch gewoon even iets in elkaar klikken?","Elke klant ooit",2,'r mg']];
+$('quotes').innerHTML=quotes.map(([q,w,r,c],i)=>`<div class="q dr ${c}" style="--r:${r}deg;transform:rotate(${r}deg);animation-delay:${.3+i*.25}s"><p class="big" style="font-size:19px;letter-spacing:-.03em">“${q}”</p><p style="font-size:13px;margin-top:4px">${w}</p></div>`).join('');
+
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const C=[...document.querySelectorAll('.cnt')].map(e=>{const m=e.textContent.match(/^(~?)([\d.]+)(.*)$/);return m&&{e,p:m[1],v:+m[2].replace(/\./g,''),x:m[3],t:e.textContent}}).filter(Boolean);
+const count=sec=>C.filter(c=>sec.contains(c.e)).forEach(c=>{if(still){c.e.textContent=c.t;return}const t0=performance.now(),d=1400;c.e.textContent=c.p+'0'+c.x;const f=t=>{if(!sec.classList.contains('on')){c.e.textContent=c.t;return}const k=Math.min(1,(t-t0-250)/d),e=k<0?0:1-(1-k)**3;c.e.textContent=c.p+Math.round(c.v*e).toLocaleString('nl-NL')+c.x;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+
+document.body.classList.add('js');
+const S=[...document.querySelectorAll('.s')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{const on=e.isIntersecting;if(on&&!e.target.classList.contains('on')){e.target.classList.add('on');count(e.target)}else if(!on)e.target.classList.remove('on')}),{threshold:.45});
+S.forEach(x=>io.observe(x));
+const top=document.createElement('button');top.id='top';top.textContent='↑';top.setAttribute('aria-label','Terug naar boven');document.body.append(top);
+top.onclick=()=>scrollTo({top:0,behavior:still?'auto':'smooth'});
+addEventListener('scroll',()=>top.classList.toggle('v',scrollY>600),{passive:true});
+const h=parseInt((location.hash.match(/^#s(\d+)$/)||[])[1]);if(h&&S[h-1])S[h-1].scrollIntoView();
+
+const ERA={"2023":"Nov 2023: start bij Ordina","2024":"2024: flows, dashboards en de Sopra Steria-remix","2025":"2025: het Nintex-killer-jaar, en in oktober senior","2026":"2026: het tijdperk van AI-agents"};
+let mounted=false;
+window.hairline=fig=>{
+  if(mounted)return;mounted=true;
+  const stage=$('stage');
+  HL.inject(document);
+  stage.setAttribute('data-hairline',fig.name);stage.setAttribute('data-hairline-theme','dark');
+  stage.setAttribute('role','img');stage.setAttribute('aria-label','Platenspeler met één groef per jaar: wijs een groef aan en de naald valt in dat jaar.');
+  const svg=HL.mk('svg',{viewBox:'0 0 400 320','aria-hidden':'true'},stage);
+  let txt='rest';
+  const read={get textContent(){return txt},set textContent(v){txt=String(v??'');$('turnread').textContent=txt==='rest'?'Wijs een jaar aan':txt;$('turnera').textContent=ERA[txt]||''}};
+  fig.mount({stage,svg,read},fig.range[1]);
+  if(!still){let tour=null;new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!tour)tour=HL.tour(stage,fig.tour,()=>{});else if(!e.isIntersecting&&tour){tour.stop();tour=null}}),{threshold:.6}).observe(stage)}
+};
+}
+</script>
+<script type="module" id="hl-figure">/**
+ * Platenspeler: a turntable with a career on the record, one groove a year.
+ * The pointer picks a groove on the record; the tonearm swings over to it on
+ * the 700ms curve, lifting on the way, and the groove goes bright. The
+ * read-out names the year. The slider is how high the arm lifts in transit.
+ */
+const {
+  Cam, circ, clamp, facing, fit, open, poly, prism, proj, rad, ringAt, rings, rrect, unproj,
+  tdone, tset, tval, tween, disposer, mk, pointer, put, register, solid,
+} = HL;
+
+const PW = 124, PD = 100, PZ = 12;          // plinth
+const CX = 52, CY = 50, PR = 42, TZ = 18;    // platter centre, radius, top
+const RZ = TZ + 0.4;                         // the record's face
+const YEARS = [2023, 2024, 2025, 2026], GR = [36, 30, 24, 18];
+const PV = [110, 14], L = 66, AZ = 28;       // tonearm pivot, length, height
+const REST = 90;                             // parked: the arm points straight down the plinth
+
+/** A circle ring of radius r about (x, y), with enough steps to stay round. */
+const ringAround = (x, y, r, n) => circ(r, n).map((q) => ({ ...q, u: q.u + x, v: q.v + y }));
+
+/** The arm angle that sets the stylus on a groove of radius r. */
+function angleFor(r) {
+  const dx = CX - PV[0], dy = CY - PV[1], D = Math.hypot(dx, dy);
+  const phi = Math.acos(clamp((L * L + D * D - r * r) / (2 * L * D), -1, 1));
+  return Math.atan2(dy, dx) * 180 / Math.PI - phi * 180 / Math.PI;
+}
+const TARGET = GR.map(angleFor);
+
+function mount({ stage, svg, read }, value) {
+  const bag = disposer();
+  let lift = value;
+
+  const C = Cam(45, 0.5, 1.86);
+  fit(C, [[0, 0, 0], [PW, 0, 0], [0, PD, 0], [PW, PD, 0], [PV[0], PV[1], AZ + 20], [CX, CY - PR, TZ]], 200, 170);
+  const P = proj(C), front = facing(C);
+  const g = mk("g", {}, svg);
+
+  // the plinth
+  const [pRing, pIn] = rings(0, 0, PW, PD, 10, 1.8);
+  put(solid(g), prism(P, front, pRing, pIn, 0, PZ));
+  // the armrest, a small post the parked arm sits on
+  const [aRing, aIn] = rings(PV[0] - 3, PV[1] + L - 16, PV[0] + 3, PV[1] + L - 10, 2.5, 0.8);
+  // the platter, a round slab, and the record on it
+  const plat = ringAround(CX, CY, PR, 40), platIn = ringAround(CX, CY, PR - 1.6, 40);
+  put(solid(g), prism(P, front, plat, platIn, PZ, TZ));
+  mk("path", { d: poly(ringAt(P, ringAround(CX, CY, PR - 2.5, 40), RZ)), class: "nf" }, g);
+  const grooves = GR.map((r) => mk("path", { d: poly(ringAt(P, ringAround(CX, CY, r, 36), RZ)), class: "nf lo" }, g));
+  mk("path", { d: poly(ringAt(P, ringAround(CX, CY, 11, 24), RZ)) }, g);
+  mk("path", { d: poly(ringAt(P, ringAround(CX, CY, 7.5, 20), RZ)), class: "nf lo" }, g);
+  put(solid(g), prism(P, front, ringAround(CX, CY, 1.6, 10), ringAround(CX, CY, 1, 10), RZ, RZ + 4));
+  put(solid(g), prism(P, front, aRing, aIn, PZ, AZ - 3));
+
+  // the tonearm: counterweight, pivot post, arm and headshell, redrawn as it swings
+  const cw = solid(g), post = solid(g);
+  put(post, prism(P, front, ringAround(PV[0], PV[1], 5, 16), ringAround(PV[0], PV[1], 3.8, 16), PZ, AZ - 2));
+  const arm = mk("path", { class: "sil" }, g), shell = mk("path", { class: "sil" }, g), drop = mk("path", { class: "nf lo" }, g);
+  const ang = tween(REST);
+  let from = REST, to = REST, last = null;
+
+  function draw(th) {
+    const p = Math.abs(to - from) < 0.01 ? 0 : clamp((th - from) / (to - from), 0, 1);
+    const z = AZ + lift * 4 * p * (1 - p);
+    if (last && last[0] === th && last[1] === z) return;
+    last = [th, z];
+    const ux = Math.cos(rad(th)), uy = Math.sin(rad(th)), nx = -uy, ny = ux, w = 1.4;
+    const at = (a, b, h) => P(PV[0] + ux * a + nx * b, PV[1] + uy * a + ny * b, h);
+    put(cw, prism(P, front, ringAround(PV[0] - ux * 11, PV[1] - uy * 11, 4, 14), ringAround(PV[0] - ux * 11, PV[1] - uy * 11, 2.9, 14), z - 4, z + 3));
+    arm.setAttribute("d", poly([at(-8, -w, z), at(L - 7, -w, z), at(L - 7, w, z), at(-8, w, z)]));
+    shell.setAttribute("d", poly(rrect(L - 9, -3.6, L + 3, 3.6, 1.4, 3).map((q) => at(q.u, q.v, z))));
+    drop.setAttribute("d", open([at(L, 0, z), at(L, 0, RZ + (z - AZ) * 0.2)]));
+  }
+  draw(REST);
+
+  const B = register(stage, (_dt, now) => { draw(tval(ang, now)); return !tdone(ang, now); });
+  bag.add(B.unregister);
+
+  // rest: the newest groove is the one lit
+  let act = -1;
+  const mark = (a) => grooves.forEach((el, i) => el.classList.toggle("hi", a < 0 ? i === 3 : i === a));
+  mark(-1);
+
+  /** The groove under the pointer, tested on the record's face, which never moves. */
+  function hit([sx, sy]) {
+    const [x, y] = unproj(C, sx, sy, RZ), d = Math.hypot(x - CX, y - CY);
+    if (d < 14 || d > PR) return -1;
+    let best = 0;
+    GR.forEach((r, i) => { if (Math.abs(d - r) < Math.abs(d - GR[best])) best = i; });
+    return best;
+  }
+
+  function setActive(a) {
+    if (a === act) return;
+    act = a;
+    const now = performance.now();
+    from = tval(ang, now); to = a < 0 ? REST : TARGET[a];
+    tset(ang, to, now, 0);
+    mark(a);
+    read.textContent = a < 0 ? "rest" : String(YEARS[a]);
+    B.wake();
+  }
+
+  bag.add(pointer(stage, { move: (p) => setActive(hit(p)), leave: () => setActive(-1) }));
+  bag.add(() => svg.replaceChildren());
+  return { set: (v) => { lift = v; last = null; B.wake(); }, destroy: bag.dispose };
+}
+
+hairline({
+  name: "platenspeler",
+  means: "A turntable with one groove a year: point at a groove and the tonearm swings over and drops into that year.",
+  rules: [1, 4, 5, 8],
+  range: [0, 8, 16],
+  tour: [[187, 168], [187, 162], [187, 157], [187, 151], null],
+  mount,
+});
+</script>
+</body>
+</html>
