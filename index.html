@@ -52,12 +52,39 @@ p{margin:0}
 .burst::before{content:"";position:absolute;z-index:-1;inset:-34% -18%;background:var(--mg);clip-path:polygon(50% 0,59% 22%,82% 6%,76% 31%,100% 30%,82% 48%,100% 66%,75% 67%,82% 94%,59% 78%,50% 100%,41% 78%,18% 94%,25% 67%,0 66%,18% 48%,0 30%,24% 31%,18% 6%,41% 22%);transform:rotate(-6deg)}
 .burst.p::before{background:var(--paper)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:root{--sc:1}
+@media(max-width:380px){:root{--sc:.86}}
+@media(min-width:900px){:root{--sc:1.15}}
+@media(min-width:1400px){:root{--sc:1.3}}
+.col,.side,.trio,.quad{display:contents}
+.s .side{order:1}.s .side.first{order:-1}.s .after{order:2}
+@media(max-width:600px){
+ body.js #deck{padding:0}
+ .s,body.js .s{max-width:none;aspect-ratio:auto;min-height:100svh;border-radius:0;margin:0;padding:max(48px,calc(env(safe-area-inset-top) + 32px)) 20px max(56px,calc(env(safe-area-inset-bottom) + 40px));scroll-snap-align:start}
+}
+@media(min-width:900px){
+ body.js #deck{padding:24px}
+ .s,body.js .s{max-width:1160px;aspect-ratio:auto;min-height:min(calc(100svh - 48px),820px);padding:56px 72px;margin:0 auto 24px}
+ .s.two{flex-direction:row;align-items:center;gap:64px}
+ .s.two>.col,.s.two>.side{display:flex;flex-direction:column;gap:16px;flex:1 1 0}
+ .s.two>.side{order:2}.s .after{order:0}
+ .s:not(.two){padding-inline:max(72px,calc((100% - 760px) / 2))}
+ .trio{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+ .quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;align-items:start}
+ #eras{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+ #tracks,#quotes{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #quotes{gap:32px!important}
+ .rc{align-self:center;width:min(100%,460px)}
+ .card{align-self:center;width:min(100%,480px)}
+ #turn{margin:0}#turnread{top:8px}
+ #s1 .side{align-self:stretch;justify-content:center}
+}
 </style>
 </head>
 <body>
 <main id="deck">
 
-<section class="s" id="s1">
+<section class="s two" id="s1">
 <style>
 #turn{position:relative;margin:-48px -12px -40px}
 #turn [data-hairline]{--hl-plate:var(--night);--hl-edge:var(--paper);--hl-mid:var(--hl-midc);--hl-lo:var(--hl-loc);--hl-hi:var(--or);--hairline-stroke:1.4}
@@ -66,12 +93,12 @@ p{margin:0}
 </style>
 <div class="a" style="width:320px;height:320px;background:var(--or);right:-120px;top:-80px"></div>
 <div class="a" style="width:260px;height:260px;background:var(--mg);left:-120px;bottom:-60px;opacity:.4"></div>
-<div id="turn"><span id="turnread">Wijs een jaar aan</span><div id="stage"></div></div>
-<p id="turnera" aria-live="polite"></p>
-<p class="k">Nov 2023 tot dec 2026</p>
-<h1 class="pop" style="font-size:56px">3 Years<br>Unwrapped</h1>
+<div class="side first"><div id="turn"><span id="turnread">Wijs een jaar aan</span><div id="stage"></div></div>
+<p id="turnera" aria-live="polite"></p></div>
+<div class="col"><p class="k">Nov 2023 tot dec 2026</p>
+<h1 class="pop" style="font-size:calc(56px*var(--sc))">3 Years<br>Unwrapped</h1>
 <p style="font-size:18px;font-weight:500">Sander van Kleef</p>
-<p class="mu" style="max-width:26ch">38 maanden lang bouwde Sander aan Power Platform, flows en AI-agents. Zet de naald op een jaar, of scroll verder.</p>
+<p class="mu" style="max-width:26ch">38 maanden lang bouwde Sander aan Power Platform, flows en AI-agents. Zet de naald op een jaar, of scroll verder.</p></div>
 </section>
 
 <section class="s">
@@ -89,12 +116,12 @@ p{margin:0}
 </div>
 </section>
 
-<section class="s">
+<section class="s two">
 <div class="a" style="width:280px;height:280px;background:var(--or);right:-140px;top:-60px;opacity:.45"></div>
-<p class="k">Zijn top genre</p>
-<h2 class="pop" style="font-size:60px">Power Automate</h2>
-<p class="mu" style="font-weight:500">In 6 van zijn 9 projecten</p>
-<div id="genres" style="margin-top:8px;display:grid;gap:12px"></div>
+<div class="col"><p class="k">Zijn top genre</p>
+<h2 class="pop" style="font-size:calc(60px*var(--sc))">Power Automate</h2>
+<p class="mu" style="font-weight:500">In 6 van zijn 9 projecten</p></div>
+<div class="side"><div id="genres" style="margin-top:8px;display:grid;gap:12px"></div></div>
 </section>
 
 <section class="s">
@@ -103,12 +130,12 @@ p{margin:0}
 <div id="eras" style="display:grid;gap:16px"></div>
 </section>
 
-<section class="s">
+<section class="s two">
 <div class="a" style="width:340px;height:340px;background:var(--or);left:-80px;top:20%;opacity:.35"></div>
-<p class="k">Juni 2024, Brussel</p>
-<h2 style="font-size:84px"><span class="burst">Called it.</span></h2>
-<p style="font-size:18px">Op de European Power Platform Conference viel het woord <b>Copilot</b> in elke sessie. Sander zag de trend al aankomen.</p>
-<p class="acc" style="font-size:18px;font-weight:700">Twee jaar later bouwt hij zelf AI-agents.</p>
+<div class="col"><p class="k">Juni 2024, Brussel</p>
+<h2 style="font-size:calc(84px*var(--sc))"><span class="burst">Called it.</span></h2></div>
+<div class="side"><p style="font-size:18px">Op de European Power Platform Conference viel het woord <b>Copilot</b> in elke sessie. Sander zag de trend al aankomen.</p>
+<p class="acc" style="font-size:18px;font-weight:700">Twee jaar later bouwt hij zelf AI-agents.</p></div>
 </section>
 
 <section class="s">
@@ -116,32 +143,33 @@ p{margin:0}
 <ol id="tracks" style="list-style:none;padding:0;margin:0;display:grid;gap:16px"></ol>
 </section>
 
-<section class="s" style="background:var(--or);color:var(--ink)">
-<p class="k m">Grootste hit, maart 2026</p>
-<div><span class="big burst p cnt" style="font-size:168px;letter-spacing:-.07em">80</span></div>
-<h2 style="font-size:34px">workflows van Nintex naar Power Automate</h2>
-<p style="font-weight:500">Live bij een netbeheerder, op tijd, vóór het platform uitging. Zijn mooiste dag in drie jaar.</p>
+<section class="s two" style="background:var(--or);color:var(--ink)">
+<div class="col"><p class="k m">Grootste hit, maart 2026</p>
+<h2 class="after" style="font-size:calc(34px*var(--sc))">workflows van Nintex naar Power Automate</h2>
+<p class="after" style="font-weight:500">Live bij een netbeheerder, op tijd, vóór het platform uitging. Zijn mooiste dag in drie jaar.</p></div>
+<div class="side"><div><span class="big burst p cnt" style="font-size:calc(168px*var(--sc));letter-spacing:-.07em">80</span></div></div>
 </section>
 
-<section class="s">
-<p class="k">Zijn releases</p>
-<h2 class="pop" style="font-size:52px">7 certificaten</h2>
-<p class="mu" style="font-weight:500">2024 was zijn album-jaar: 4 releases</p>
-<ol id="certs" style="list-style:none;padding:0;margin:8px 0 0;display:grid;gap:4px"></ol>
+<section class="s two">
+<div class="col"><p class="k">Zijn releases</p>
+<h2 class="pop" style="font-size:calc(52px*var(--sc))">7 certificaten</h2>
+<p class="mu" style="font-weight:500">2024 was zijn album-jaar: 4 releases</p></div>
+<div class="side"><ol id="certs" style="list-style:none;padding:0;margin:8px 0 0;display:grid;gap:4px"></ol></div>
 </section>
 
 <section class="s">
 <p class="k">Impact</p>
-<div><span class="big burst" style="font-size:88px">½ dag</span><p style="font-weight:500;margin-top:16px">bespaard per bid, dankzij de BID-agent die hij bouwde</p></div>
-<div><div class="big cnt" style="font-size:64px">3</div><p class="mu" style="font-weight:500">man sterk team dat hij als teamlead aanstuurde</p></div>
-<div><div class="big cnt" style="font-size:64px">3</div><p class="mu" style="font-weight:500">AI-prompts van zijn hand die mails categoriseren, sentiment lezen en een antwoord schrijven</p></div>
+<div class="trio"><div><span class="big burst" style="font-size:calc(88px*var(--sc))">½ dag</span><p style="position:relative;z-index:1;font-weight:500;margin-top:28px">bespaard per bid, dankzij de BID-agent die hij bouwde</p></div>
+<div><div class="big cnt" style="font-size:calc(64px*var(--sc))">3</div><p class="mu" style="font-weight:500">man sterk team dat hij als teamlead aanstuurde</p></div>
+<div><div class="big cnt" style="font-size:calc(64px*var(--sc))">3</div><p class="mu" style="font-weight:500">AI-prompts van zijn hand die mails categoriseren, sentiment lezen en een antwoord schrijven</p></div></div>
 </section>
 
-<section class="s">
+<section class="s two">
 <div class="a" style="width:280px;height:280px;background:var(--or);right:-130px;top:-90px;opacity:.4"></div>
-<p class="k">Zijn werkdag</p>
-<div><div class="big acc cnt pop" style="font-size:76px">~730 uur</div><p style="font-weight:500;margin-top:4px">in meetings: ruim 30 dagen non-stop vergaderen</p></div>
-<div class="stick m" style="padding:12px 16px">
+<div class="col"><p class="k">Zijn werkdag</p>
+<div><div class="big acc cnt pop" style="font-size:calc(76px*var(--sc))">~730 uur</div><p style="font-weight:500;margin-top:4px">in meetings: ruim 30 dagen non-stop vergaderen</p></div>
+<p class="mu after" style="font-size:14px">Vaste afsluiter: <b style="color:var(--text)">Vriendelijke groeten</b>. Prime time: <b style="color:var(--text)">vroege vogel</b>, zijn beste flows bouwt hij vóór 9:00.</p></div>
+<div class="side"><div class="stick m" style="padding:12px 16px">
 <p style="font-weight:700">Inbox: 5 tot 10 mails per dag</p>
 <p style="font-size:14px;margin-top:4px">Tot zijn naamgenoot binnenkwam. Daarna 20 tot 30, feat. Sander van Kleef (de andere).</p>
 </div>
@@ -149,8 +177,7 @@ p{margin:0}
 <p class="mu" style="font-size:14px;font-weight:700;margin-bottom:4px">Top 2 in Teams</p>
 <p style="font-weight:700;font-size:19px">1. “Zie je mijn scherm?”</p>
 <p style="font-weight:700;font-size:19px">2. “Ik moet zo door.”</p>
-</div>
-<p class="mu" style="font-size:14px">Vaste afsluiter: <b style="color:var(--text)">Vriendelijke groeten</b>. Prime time: <b style="color:var(--text)">vroege vogel</b>, zijn beste flows bouwt hij vóór 9:00.</p>
+</div></div>
 </section>
 
 <section class="s">
@@ -162,36 +189,36 @@ p{margin:0}
 <section class="s">
 <div class="a" style="width:360px;height:360px;background:var(--mg);left:-60px;top:-120px;opacity:.35"></div>
 <p class="k m">Most played, on repeat sinds 2023</p>
-<div class="q" style="padding:20px;border-radius:28px"><h2 style="font-size:40px">“We gaan het gewoon doen en we kijken wat eruit komt.”</h2></div>
+<div class="q" style="padding:20px;border-radius:28px"><h2 style="font-size:calc(40px*var(--sc))">“We gaan het gewoon doen en we kijken wat eruit komt.”</h2></div>
 <p class="mu" style="font-weight:500;margin-top:8px">Sander, ongeveer elke week</p>
 </section>
 
 <section class="s">
 <p class="k">Fun facts</p>
-<div><span class="big acc cnt pop" style="font-size:72px">~4.900</span><p style="font-weight:500">koppen koffie, 7 per dag</p></div>
-<div><div class="big cnt" style="font-size:50px">~49.000 km</div><p class="mu" style="font-weight:500">in de auto: 1,2× de wereld rond</p></div>
-<div><div class="big" style="font-size:44px">Dagelijks</div><p class="mu" style="font-weight:500">een potje tafeltennis na de lunch</p></div>
-<div class="stick m" style="padding:14px 16px;transform:rotate(1deg)"><p class="big" style="font-size:24px">Track 404: Solution Not Found</p><p style="font-size:14px;margin-top:4px">Component library uit een solution verwijderd, app plat. De back-up redde de dag.</p></div>
+<div class="quad"><div><span class="big acc cnt pop" style="font-size:calc(72px*var(--sc))">~4.900</span><p style="font-weight:500">koppen koffie, 7 per dag</p></div>
+<div><div class="big cnt" style="font-size:calc(50px*var(--sc))">~49.000 km</div><p class="mu" style="font-weight:500">in de auto: 1,2× de wereld rond</p></div>
+<div><div class="big" style="font-size:calc(44px*var(--sc))">Dagelijks</div><p class="mu" style="font-weight:500">een potje tafeltennis na de lunch</p></div>
+<div class="stick m" style="padding:14px 16px;transform:rotate(1deg)"><p class="big" style="font-size:calc(24px*var(--sc))">Track 404: Solution Not Found</p><p style="font-size:14px;margin-top:4px">Component library uit een solution verwijderd, app plat. De back-up redde de dag.</p></div></div>
 </section>
 
-<section class="s">
+<section class="s two">
 <div class="a" style="width:340px;height:340px;background:var(--mg);right:-150px;top:-100px;opacity:.45"></div>
 <div class="a" style="width:240px;height:240px;background:var(--or);left:-120px;bottom:-60px;opacity:.35"></div>
-<p class="k m">Carpool karaoke, solo-editie</p>
-<div><div class="big cnt pop" style="font-size:76px">~610 uur</div><p style="font-weight:500;margin-top:4px">live in zijn eigen concertzaal op de snelweg</p></div>
+<div class="col"><p class="k m">Carpool karaoke, solo-editie</p>
+<div><div class="big cnt pop" style="font-size:calc(76px*var(--sc))">~610 uur</div><p style="font-weight:500;margin-top:4px">live in zijn eigen concertzaal op de snelweg</p></div>
 <div>
 <p class="mu" style="font-size:14px;font-weight:700;margin-bottom:4px">Top-artiesten in de auto</p>
 <p style="font-weight:700;font-size:20px">1. Jay-Z</p><p class="mu" style="font-size:14px;margin-bottom:4px">Anthem: Takeover</p>
 <p style="font-weight:700;font-size:20px">2. Blxst</p><p class="mu" style="font-size:14px">Anthem: Overrated</p>
-</div>
-<div>
+</div></div>
+<div class="side"><div>
 <p class="mu" style="font-size:14px;font-weight:700;margin-bottom:8px">Zangmeter</p>
 <div style="display:flex;justify-content:space-between;font-size:14px;font-weight:700"><span>In zijn hoofd</span><span class="acc">8/10</span></div>
 <div class="gr bar" style="width:80%;background:var(--or);margin:4px 0 12px"></div>
 <div style="display:flex;justify-content:space-between;font-size:14px;font-weight:700"><span>In het echt</span><span>5,5/10</span></div>
 <div class="gr bar" style="width:55%;background:var(--paper);margin-top:4px;transition-delay:.9s"></div>
 </div>
-<p class="mu" style="font-size:14px">Ook op repeat: <b style="color:var(--text)">Bureau Sport</b>, bellen met collega’s en af en toe heerlijke stilte.</p>
+<p class="mu" style="font-size:14px">Ook op repeat: <b style="color:var(--text)">Bureau Sport</b>, bellen met collega’s en af en toe heerlijke stilte.</p></div>
 </section>
 
 <section class="s">
@@ -200,7 +227,7 @@ p{margin:0}
 <p class="k">Zijn type</p>
 <div class="card fl">
 <p style="font-size:12px;font-weight:700">Kaart 1 van 1, zeldzaam</p>
-<h2 style="font-size:44px;margin:8px 0 12px">The Flow-to-Agent Evolver</h2>
+<h2 style="font-size:calc(44px*var(--sc));margin:8px 0 12px">The Flow-to-Agent Evolver</h2>
 <div class="st"><span>Daadkrachtig</span><span>99</span></div>
 <div class="st"><span>Innovatief</span><span>97</span></div>
 <div class="st"><span>Behulpzaam</span><span>98</span></div>
@@ -208,14 +235,14 @@ p{margin:0}
 </div>
 </section>
 
-<section class="s">
+<section class="s two">
 <div class="a" style="width:340px;height:340px;background:var(--or);right:-160px;bottom:-120px;opacity:.5"></div>
-<p class="k">Bedankt, Sopra Steria</p>
+<div class="col"><p class="k">Bedankt, Sopra Steria</p>
 <p style="font-size:18px;font-weight:500">Voor Sander was Sopra Steria een uitstekende start van zijn carrière, en een plek vol kansen om zichzelf te ontwikkelen.</p>
-<p class="mu" style="font-size:14px">Hij bedankt het Power Platform-team (in het bijzonder Ard Oudhuizen en Ties van den Wijngaard), William Wolbers, Bart Wesselink, Edwin Rienstra en de hele Microsoft en IBM Area.</p>
-<p class="k m" style="margin-top:16px">Next up</p>
-<h2 class="pop o" style="font-size:72px">Sogeti</h2>
-<p class="acc" style="font-size:18px;font-weight:700">Meer focus op AI en klantwerk.</p>
+<p class="mu" style="font-size:14px">Hij bedankt het Power Platform-team (in het bijzonder Ard Oudhuizen en Ties van den Wijngaard), William Wolbers, Bart Wesselink, Edwin Rienstra en de hele Microsoft en IBM Area.</p></div>
+<div class="side"><p class="k m">Next up</p>
+<h2 class="pop o" style="font-size:calc(72px*var(--sc))">Sogeti</h2>
+<p class="acc" style="font-size:18px;font-weight:700">Meer focus op AI en klantwerk.</p></div>
 </section>
 
 </main>
@@ -233,7 +260,8 @@ p{margin:0}
 html{scroll-snap-type:y proximity}
 body.js #deck{padding:24px 12px 48px}
 body.js .s{scroll-snap-align:center;margin-bottom:28px}
-body.js .s.on>:not(.a):not(style){animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+body.js .s.on>:not(.a):not(style):not(.col):not(.side):not(.trio):not(.quad),body.js .s.on>.col>*,body.js .s.on>.side>*,body.js .s.on>.trio>*,body.js .s.on>.quad>*{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+body.js .s.on>.side>*{animation-delay:.3s}body.js .s.on>*>:nth-child(2){animation-delay:.12s}body.js .s.on>*>:nth-child(3){animation-delay:.24s}body.js .s.on>*>:nth-child(4){animation-delay:.36s}
 body.js .s.on>:nth-child(3){animation-delay:.12s}body.js .s.on>:nth-child(4){animation-delay:.24s}body.js .s.on>:nth-child(5){animation-delay:.36s}body.js .s.on>:nth-child(6){animation-delay:.48s}body.js .s.on>:nth-child(7){animation-delay:.6s}
 body.js .s.on>.rc:not(.a):not(style){animation:print 1.4s steps(14) .3s both}
 body.js .s.on>.fl:not(.a):not(style){animation:flip 1s cubic-bezier(.2,.8,.2,1) .25s both}
@@ -970,9 +998,9 @@ const $=i=>document.getElementById(i);
 const genres=[["Power Automate",6],["SharePoint",5],["Power Apps",4],["Dataverse",3],["Copilot Studio",2]];
 $('genres').innerHTML=genres.map(([n,v],i)=>`<div><div style="display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-bottom:4px"><span>${n}</span><span class="mu">${v}</span></div><div class="gr bar" style="width:${v/6*100}%;background:${i?'var(--paper)':'var(--or)'};transition-delay:${.5+i*.12}s"></div></div>`).join('');
 const eras=[["Nov 2023","Start bij Ordina"],["2024","Flows en dashboards, Ordina (Sopra Steria Remix)"],["2025","Het Nintex-killer-jaar"],["Okt 2025","Level up: Senior Consultant en Developer",1],["2026","Het tijdperk van AI-agents",1]];
-$('eras').innerHTML=eras.map(([y,t,a])=>`<div><div class="big ${a?'acc pop':''}" style="font-size:40px">${y}</div><div class="mu" style="font-weight:500;margin-top:4px">${t}</div></div>`).join('');
+$('eras').innerHTML=eras.map(([y,t,a])=>`<div><div class="big ${a?'acc pop':''}" style="font-size:calc(40px*var(--sc))">${y}</div><div class="mu" style="font-weight:500;margin-top:4px">${t}</div></div>`).join('');
 const tracks=[["Nintex naar Power Automate","Netbeheerder, 14 maanden"],["Compliance-app","Intern, 17 maanden: zijn langste track"],["BID Office Agent","Intern, als teamlead"],["Nieuwsflits-agent","Overheid, Copilot Studio"],["Applicatieregister","Overheid, Dataverse"]];
-$('tracks').innerHTML=tracks.map(([t,m],i)=>`<li style="display:flex;gap:16px;align-items:center"><span class="big" style="flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;font-size:28px;letter-spacing:-.02em;background:${i?'var(--paper)':'var(--or)'};color:var(--ink);border:var(--line) solid var(--ink);box-shadow:3px 3px 0 ${i?'var(--or)':'var(--mg)'}">${i+1}</span><span><b style="font-size:19px">${t}</b><br><span class="mu" style="font-size:14px">${m}</span></span></li>`).join('');
+$('tracks').innerHTML=tracks.map(([t,m],i)=>`<li style="display:flex;gap:16px;align-items:center"><span class="big" style="flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;font-size:calc(28px*var(--sc));letter-spacing:-.02em;background:${i?'var(--paper)':'var(--or)'};color:var(--ink);border:var(--line) solid var(--ink);box-shadow:3px 3px 0 ${i?'var(--or)':'var(--mg)'}">${i+1}</span><span><b style="font-size:19px">${t}</b><br><span class="mu" style="font-size:14px">${m}</span></span></li>`).join('');
 const certs=[["PL-100","Feb 2024"],["PL-200","Apr 2024"],["AI-900","Sep 2024"],["PSM I","Okt 2024"],["AI-102","Jan 2025"],["Agent Academy","Mei 2026"],["GH-300, GitHub Copilot","Jul 2026"]];
 $('certs').innerHTML=certs.map(([n,d],i)=>`<li style="display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule)"><span class="mu" style="width:20px;font-size:13px">${i+1}</span><span style="flex:1;font-weight:700">${n}</span><span class="mu" style="font-size:13px">${d}</span></li>`).join('');
 const quotes=[["Enorm bedankt voor het overzetten van alle workflows.","Developer, netbeheerder",-2,''],["Heel scherp in het bewaken van de scope.","CISO",1.5,'r'],["Klasse gedaan!","Voor het binnenhalen van een nieuwe opdracht",-1,''],["Het is toch gewoon even iets in elkaar klikken?","Elke klant ooit",2,'r mg']];
