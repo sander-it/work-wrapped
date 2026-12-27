@@ -6,7 +6,7 @@ Live: https://sander-it.github.io/work-wrapped/
 
 ## Wat erin zit
 
-- `index.html` is de hele pagina: zestien schermen onder elkaar, met animaties die starten zodra een scherm in beeld komt. Op het eerste scherm staat een interactieve platenspeler.
+- `index.html` is de hele pagina: zeventien schermen onder elkaar, met animaties die starten zodra een scherm in beeld komt. Op het eerste scherm staat een interactieve platenspeler.
 - `og-image.png` is het preview-plaatje (1200×627) dat LinkedIn en andere sites bij de link tonen.
 - `.nojekyll` zorgt dat GitHub Pages de bestanden serveert zoals ze zijn.
 
